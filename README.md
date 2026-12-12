@@ -126,13 +126,13 @@
       <br><sub>Render original con el dispositivo en horizontal.</sub>
     </td>
     <td align="center" valign="top">
-      <a href="assets/maqueta-en-uso.jpg"><img src="assets/maqueta-en-uso.jpg" alt="Interacción con una pantalla táctil de la maqueta física" width="460"></a>
-      <br><sub>Maqueta física · Fotograma del vídeo de presentación.</sub>
+      <a href="assets/galeria/prototipo-en-uso.webp"><img src="assets/galeria/prototipo-en-uso.webp" alt="Foto de JEZERO en uso: las cuatro estaciones táctiles y la colonia virtual en una tableta" width="460"></a>
+      <br><sub>Foto del prototipo en uso · <a href="https://diegolop.es/blog">Blog de Diego</a>.</sub>
     </td>
   </tr>
 </table>
 
-<p align="center"><a href="GALERIA.md"><strong>Ver la galería de imágenes originales</strong></a><br><sub>Tres renders y dos capturas directas del software, disponibles a resolución completa.</sub></p>
+<p align="center"><a href="GALERIA.md"><strong>Ver la galería de imágenes originales</strong></a><br><sub>Una foto del prototipo, tres renders y dos capturas directas del software a resolución completa.</sub></p>
 
 ## La presentación, en 30 segundos
 

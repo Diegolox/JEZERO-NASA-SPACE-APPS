@@ -2,7 +2,17 @@
 <p align="center">La maqueta, sus detalles y el gemelo digital.</p>
 <p align="center"><a href="README.md"><strong>Presentación del proyecto</strong></a> &nbsp; · &nbsp; <a href="https://nasa.juan.re/"><strong>Jugar en nasa.juan.re</strong></a></p>
 
-<p align="justify">Una selección de <strong>cinco imágenes originales</strong> para presentar JEZERO y preparar su contenido en las webs de Diego y del IEEE. Abre cada imagen para verla a resolución completa. Ninguna se ha extraído de un vídeo: los renders se conservan tal como se generaron y las capturas se han tomado directamente de la aplicación.</p>
+<p align="justify">Una selección de <strong>seis imágenes originales</strong> para presentar JEZERO y preparar su contenido en las webs de Diego y del IEEE. Abre cada imagen para verla a resolución completa. Ninguna se ha extraído de un vídeo: la foto del prototipo procede del blog de Diego, los renders se conservan tal como se generaron y las capturas se han tomado directamente de la aplicación.</p>
+
+## El prototipo en uso
+
+<p align="center">
+  <a href="assets/galeria/prototipo-en-uso.webp"><img src="assets/galeria/prototipo-en-uso.webp" alt="Foto del prototipo de JEZERO en uso, con cuatro estaciones físicas y una tableta que muestra el gemelo digital" width="900"></a>
+  <br>
+  <sub>Foto de la maqueta real · <a href="assets/galeria/prototipo-en-uso.webp">WebP original, 1280 × 960</a> · <a href="https://diegolop.es/blog">Procedencia: blog de Diego</a></sub>
+</p>
+
+<p align="justify">Las estaciones físicas y la colonia virtual se utilizan a la vez: una persona interactúa con la pantalla de un módulo mientras otra consulta el juego en la tableta. Esta fotografía se publicó en la entrada de JEZERO del <a href="https://diegolop.es/blog">blog de diegolop.es</a>.</p>
 
 ## La maqueta
 
@@ -55,6 +65,6 @@
 
 ## Créditos y uso
 
-<p align="justify">Proyecto de <strong>Juan</strong> (<a href="https://github.com/juanre7">@juanre7</a>) y <strong>Diego</strong> (<a href="https://github.com/Diegolox">@Diegolox</a>). Estas imágenes forman parte de la presentación pública de JEZERO y mantienen las condiciones del <a href="RIGHTS.md">aviso de derechos</a>. Los renders representan el diseño y las capturas muestran el software. Los modelos y archivos de fabricación se mantienen privados.</p>
+<p align="justify">Proyecto de <strong>Juan</strong> (<a href="https://github.com/juanre7">@juanre7</a>) y <strong>Diego</strong> (<a href="https://github.com/Diegolox">@Diegolox</a>). Estas imágenes forman parte de la presentación pública de JEZERO y mantienen las condiciones del <a href="RIGHTS.md">aviso de derechos</a>. La fotografía muestra el prototipo real, los renders representan el diseño y las capturas muestran el software. Los modelos y archivos de fabricación se mantienen privados.</p>
 
 <p align="center"><a href="README.md"><strong>Volver a JEZERO</strong></a></p>
