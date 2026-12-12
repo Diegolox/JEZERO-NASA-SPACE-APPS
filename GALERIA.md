@@ -1,6 +1,6 @@
 <h1 align="center">JEZERO en imágenes</h1>
 <p align="center">La maqueta, sus detalles y el gemelo digital.</p>
-<p align="center"><a href="README.md"><strong>Presentación del proyecto</strong></a> &nbsp; · &nbsp; <a href="https://nasa.juan.re/"><strong>Jugar a la demo</strong></a></p>
+<p align="center"><a href="README.md"><strong>Presentación del proyecto</strong></a> &nbsp; · &nbsp; <a href="https://nasa.juan.re/"><strong>Jugar en nasa.juan.re</strong></a></p>
 
 <p align="justify">Una selección de <strong>cinco imágenes originales</strong> para presentar JEZERO y preparar su contenido en las webs de Diego y del IEEE. Abre cada imagen para verla a resolución completa. Ninguna se ha extraído de un vídeo: los renders se conservan tal como se generaron y las capturas se han tomado directamente de la aplicación.</p>
 
@@ -34,6 +34,8 @@
 </table>
 
 ## El gemelo digital
+
+<p align="center"><strong>Explora tú mismo la base y sus estaciones.</strong><br><a href="https://nasa.juan.re/"><strong>Prueba JEZERO en nasa.juan.re</strong></a><br><sub>Juega en el navegador, sin instalar nada.</sub></p>
 
 <p align="center">
   <a href="assets/galeria/software-vista-frontal.png"><img src="assets/galeria/software-vista-frontal.png" alt="Captura directa de la base sobre Marte con estaciones, colonos e instalaciones" width="960"></a>

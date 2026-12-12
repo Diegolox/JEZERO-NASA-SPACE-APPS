@@ -2,14 +2,16 @@
 <p align="center"><strong>Aprender a vivir en Marte empieza en tus manos.</strong></p>
 <p align="center">Una base marciana, cuatro estaciones táctiles y un mundo compartido.</p>
 
+<h2 align="center"><a href="https://nasa.juan.re/">Juega a JEZERO en nasa.juan.re</a></h2>
+<p align="center">Ponte al mando de tu propia colonia en Marte.<br><strong>Abre la demo en el navegador, sigue el tutorial y prueba las estaciones sin instalar nada.</strong></p>
+
 <p align="center">
-  <a href="https://nasa.juan.re/"><strong>Jugar a la demo</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/Diegolox/JEZERO-NASA-SPACE-APPS/releases/download/presentacion/video_30s.mp4"><strong>Ver el vídeo</strong></a> &nbsp; · &nbsp;
   <a href="GALERIA.md"><strong>Explorar la galería</strong></a>
 </p>
 
 <p align="center">
-  <a href="GALERIA.md"><img src="assets/galeria/maqueta-vista-general.png" alt="Render de JEZERO: cuatro estaciones táctiles alrededor del centro de mando" width="960"></a>
+  <a href="https://nasa.juan.re/"><img src="assets/galeria/maqueta-vista-general.png" alt="Render de JEZERO: cuatro estaciones táctiles alrededor del centro de mando" width="960"></a>
   <br>
   <sub>Proyecto de Juan y Diego para NASA Space Apps 2026 · Build a Junior Astronaut Mission Trainer</sub>
 </p>
@@ -39,7 +41,7 @@
   </tr>
 </table>
 
-## Juega en el navegador
+## Tu primera misión empieza en nasa.juan.re
 
 <p align="justify">La <a href="https://nasa.juan.re/"><strong>demo pública de JEZERO</strong></a> permite jugar sin maqueta y sin instalar el proyecto. Incluye tutorial, estaciones virtuales y guardado de la partida en el navegador. Puedes cambiar entre español e inglés en los ajustes.</p>
 
@@ -52,6 +54,8 @@
   <br>
   <sub>Captura directa de la aplicación en modo demo local, con interfaz en español · 12-12-2026.</sub>
 </p>
+
+<p align="center"><a href="https://nasa.juan.re/"><strong>Empieza tu partida en nasa.juan.re</strong></a><br><sub>Sin maqueta ni instalación · Tutorial incluido · Español e inglés</sub></p>
 
 ## Cuatro estaciones, una misma base
 
