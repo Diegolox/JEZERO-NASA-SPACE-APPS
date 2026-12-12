@@ -1,45 +1,58 @@
-# Galería de JEZERO
+<h1 align="center">JEZERO en imágenes</h1>
+<p align="center">La maqueta, sus detalles y el gemelo digital.</p>
+<p align="center"><a href="README.md"><strong>Presentación del proyecto</strong></a> &nbsp; · &nbsp; <a href="https://nasa.juan.re/"><strong>Jugar a la demo</strong></a></p>
 
-Imágenes originales seleccionadas para mostrar JEZERO en GitHub y preparar su presentación en las webs de Diego y del IEEE. Abre cada imagen para verla a resolución completa.
+<p align="justify">Una selección de <strong>cinco imágenes originales</strong> para presentar JEZERO y preparar su contenido en las webs de Diego y del IEEE. Abre cada imagen para verla a resolución completa. Ninguna se ha extraído de un vídeo: los renders se conservan tal como se generaron y las capturas se han tomado directamente de la aplicación.</p>
 
-**Ninguna de las cinco imágenes de esta galería se ha extraído de un vídeo.** Los renders se conservan tal como se generaron; las capturas se han tomado directamente de la aplicación ejecutándose en Chrome.
+## La maqueta
 
-## Maqueta 3D
+<p align="center">
+  <a href="assets/galeria/maqueta-vista-general.png"><img src="assets/galeria/maqueta-vista-general.png" alt="Render original de la maqueta con las cuatro estaciones y el centro de mando" width="960"></a>
+  <br>
+  <sub>Vista general · Render del diseño v5 · <a href="assets/galeria/maqueta-vista-general.png">PNG original, 1920 × 1080</a></sub>
+</p>
 
-### Vista general
+<p align="justify">Las cuatro estaciones se reúnen alrededor del centro de mando, sobre el terreno modular de la base. Las pantallas dibujadas en los renders ilustran su función.</p>
 
-![Render original de la maqueta de JEZERO con sus cuatro estaciones y centro de mando](assets/galeria/maqueta-vista-general.png)
+<table>
+  <tr>
+    <th width="50%">Las estaciones de cerca</th>
+    <th width="50%">El centro de mando</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a href="assets/galeria/maqueta-primer-plano.png"><img src="assets/galeria/maqueta-primer-plano.png" alt="Primer plano de las estaciones y el refugio de JEZERO" width="460"></a>
+      <p align="left">Una perspectiva baja acerca las pantallas, el refugio y los detalles de las estaciones.</p>
+      <sub>Render v5 · <a href="assets/galeria/maqueta-primer-plano.png">PNG, 1920 × 1080</a></sub>
+    </td>
+    <td align="center" valign="top">
+      <a href="assets/galeria/centro-de-mando.png"><img src="assets/galeria/centro-de-mando.png" alt="Centro de mando con el dispositivo horizontal entre Agua y Energía" width="460"></a>
+      <p align="left">El dispositivo en horizontal, entre las estaciones de Agua y Energía.</p>
+      <sub>Render v5 · <a href="assets/galeria/centro-de-mando.png">PNG, 1700 × 1100</a></sub>
+    </td>
+  </tr>
+</table>
 
-[PNG original · 1920 × 1080](assets/galeria/maqueta-vista-general.png). Render del diseño v5. La interfaz dibujada en las pantallas del render ilustra su función.
+## El gemelo digital
 
-### Primer plano de las estaciones
+<p align="center">
+  <a href="assets/galeria/software-vista-frontal.png"><img src="assets/galeria/software-vista-frontal.png" alt="Captura directa de la base sobre Marte con estaciones, colonos e instalaciones" width="960"></a>
+  <br>
+  <sub>Vista frontal de la base · <a href="assets/galeria/software-vista-frontal.png">Captura PNG, 1920 × 1080</a></sub>
+</p>
 
-![Render en primer plano de las estaciones, el refugio y el centro de mando](assets/galeria/maqueta-primer-plano.png)
+<p align="justify">La maqueta se integra en un paisaje marciano con colonos, instalaciones de energía, depósitos y cultivos. La interfaz mantiene a la vista las reservas y el estado de la colonia.</p>
 
-[PNG original · 1920 × 1080](assets/galeria/maqueta-primer-plano.png). Render del diseño v5 desde una perspectiva baja.
+<p align="center">
+  <a href="assets/galeria/software-vista-colonia.png"><img src="assets/galeria/software-vista-colonia.png" alt="Vista de la colonia desde otro ángulo, capturada directamente del navegador" width="960"></a>
+  <br>
+  <sub>Perspectiva de la colonia · <a href="assets/galeria/software-vista-colonia.png">Captura PNG, 1920 × 1080</a></sub>
+</p>
 
-### Centro de mando
-
-![Render del centro de mando con el dispositivo en horizontal entre las estaciones de Agua y Energía](assets/galeria/centro-de-mando.png)
-
-[PNG original · 1700 × 1100](assets/galeria/centro-de-mando.png). Render del diseño v5 con el dispositivo en horizontal.
-
-## Software y gemelo digital
-
-### La base sobre Marte
-
-![Captura directa de JEZERO: cuatro estaciones, colonos e instalaciones sobre el terreno de Marte](assets/galeria/software-vista-frontal.png)
-
-[Captura PNG · 1920 × 1080](assets/galeria/software-vista-frontal.png). Tomada el 12 de diciembre de 2026 con la aplicación en modo demo local, calidad máxima e interfaz en español. Los recursos y las instalaciones corresponden al estado de demostración, sin conexión a placas físicas.
-
-### Perspectiva de la colonia
-
-![Captura directa del gemelo digital con las instalaciones de energía, agua y cultivo alrededor de la maqueta](assets/galeria/software-vista-colonia.png)
-
-[Captura PNG · 1920 × 1080](assets/galeria/software-vista-colonia.png). La misma demo local desde otro ángulo, capturada directamente del navegador.
+<p align="justify"><sub>Ambas capturas se tomaron el 12 de diciembre de 2026 en Chrome, con la aplicación en modo demo local, calidad máxima e interfaz en español. Los recursos y las instalaciones corresponden al estado de demostración, sin conexión a placas físicas.</sub></p>
 
 ## Créditos y uso
 
-Proyecto de **Juan (@juanre7) y Diego (@Diegolox)**. Estas imágenes forman parte de la presentación pública de JEZERO y mantienen las condiciones del [aviso de derechos](RIGHTS.md). Los renders son representaciones del diseño; las capturas muestran el software. No se incluyen modelos ni archivos de fabricación.
+<p align="justify">Proyecto de <strong>Juan</strong> (<a href="https://github.com/juanre7">@juanre7</a>) y <strong>Diego</strong> (<a href="https://github.com/Diegolox">@Diegolox</a>). Estas imágenes forman parte de la presentación pública de JEZERO y mantienen las condiciones del <a href="RIGHTS.md">aviso de derechos</a>. Los renders representan el diseño y las capturas muestran el software. Los modelos y archivos de fabricación se mantienen privados.</p>
 
-[Volver a la presentación](README.md)
+<p align="center"><a href="README.md"><strong>Volver a JEZERO</strong></a></p>
