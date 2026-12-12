@@ -6,9 +6,9 @@
 
 Un juego educativo que conecta una base marciana impresa en 3D, cuatro pantallas táctiles y un gemelo digital para gestionar recursos y resolver averías entre varios jugadores.
 
-**[Jugar a la demo](https://nasa.juan.re/) · [Ver el vídeo de presentación](https://github.com/Diegolox/JEZERO-NASA-SPACE-APPS/releases/download/presentacion/video_30s.mp4) · [Explorar la maqueta](#la-maqueta-en-3d)**
+**[Jugar a la demo](https://nasa.juan.re/) · [Ver el vídeo de presentación](https://github.com/Diegolox/JEZERO-NASA-SPACE-APPS/releases/download/presentacion/video_30s.mp4) · [Explorar la maqueta](#la-maqueta-en-3d) · [Galería original](GALERIA.md)**
 
-![Render de JEZERO: cuatro estaciones alrededor del centro de mando](assets/maqueta-jezero.jpg)
+![Render de JEZERO: cuatro estaciones alrededor del centro de mando](assets/galeria/maqueta-vista-general.png)
 
 *Proyecto de Juan y Diego para NASA Space Apps 2026 · Build a Junior Astronaut Mission Trainer.*
 
@@ -30,9 +30,9 @@ La versión web permite jugar sin tener la maqueta ni instalar el proyecto. Incl
 2. Acércate a una estación y utiliza su pantalla virtual para producir o resolver una avería.
 3. Invierte los recursos en mejoras, construye instalaciones y amplía la colonia.
 
-![Gemelo digital de JEZERO sobre el terreno marciano, con sus instalaciones y recursos](assets/gemelo-digital.jpg)
+![Captura directa del gemelo digital de JEZERO sobre Marte](assets/galeria/software-vista-frontal.png)
 
-*Fotograma de la presentación. La apariencia y el equilibrio del juego pueden evolucionar respecto al vídeo.*
+*Captura directa de la aplicación en modo demo local, con interfaz en español (12-12-2026). Los recursos corresponden al estado de demostración.*
 
 ## Cómo funciona
 
@@ -79,6 +79,15 @@ Estas imágenes y la animación son renders del diseño. El siguiente fotograma 
 *Fotograma del vídeo de presentación.*
 
 Los modelos se muestran mediante renders y vídeo. Los archivos CAD, STL y de fabricación se mantienen privados.
+
+### Galería de imágenes originales
+
+[![Primer plano del diseño 3D original de JEZERO](assets/galeria/maqueta-primer-plano.png)](GALERIA.md)
+
+**[Ver las cinco imágenes a resolución completa →](GALERIA.md)**
+
+Renders originales de la maqueta y capturas nuevas del software, sin extraer imágenes de vídeo. La galería identifica su procedencia y reúne material para la presentación del proyecto y las webs de Diego y del IEEE.
+
 
 ## Vídeo de presentación
 
