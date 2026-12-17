@@ -2,7 +2,7 @@
 <p align="center">La maqueta, sus detalles y el gemelo digital.</p>
 <p align="center"><a href="README.md"><strong>Presentación del proyecto</strong></a> &nbsp; · &nbsp; <a href="https://nasa.juan.re/"><strong>Jugar en nasa.juan.re</strong></a></p>
 
-<p align="justify">Una selección de <strong>seis imágenes originales</strong> para presentar JEZERO y preparar su contenido en las webs de Diego y del IEEE. Abre cada imagen para verla a resolución completa. Ninguna se ha extraído de un vídeo: la foto del prototipo procede del blog de Diego, los renders se conservan tal como se generaron y las capturas se han tomado directamente de la aplicación.</p>
+<p align="justify">Una selección de <strong>seis imágenes originales</strong> para presentar JEZERO y preparar su contenido en las webs de Diego y del IEEE. Abre cada imagen para verla a resolución completa. Ninguna se ha extraído de un vídeo: la foto del prototipo procede del blog de Diego, los renders se han generado a partir del diseño 3D, con las interfaces del juego en sus pantallas, y las capturas se han tomado directamente de la aplicación.</p>
 
 ## El prototipo en uso
 
@@ -17,12 +17,12 @@
 ## La maqueta
 
 <p align="center">
-  <a href="assets/galeria/maqueta-vista-general.png"><img src="assets/galeria/maqueta-vista-general.png" alt="Render original de la maqueta con las cuatro estaciones y el centro de mando" width="960"></a>
+  <a href="assets/galeria/maqueta-vista-general.png"><img src="assets/galeria/maqueta-vista-general.png" alt="Render de la maqueta con las cuatro estaciones y el centro de mando" width="960"></a>
   <br>
   <sub>Vista general · Render del diseño v5 · <a href="assets/galeria/maqueta-vista-general.png">PNG original, 1920 × 1080</a></sub>
 </p>
 
-<p align="justify">Las cuatro estaciones se reúnen alrededor del centro de mando, sobre el terreno modular de la base. Las pantallas dibujadas en los renders ilustran su función.</p>
+<p align="justify">Las cuatro estaciones se reúnen alrededor del centro de mando, sobre el terreno modular de la base. Las pantallas de las estaciones muestran los gráficos que dibujan las placas, y el centro de mando, una captura del juego en un estado de demostración. Cada cubierta tiene su color: ocre en la Mina, azul en Agua, paneles solares en Energía y verde en el Invernadero. Las bandas azules y las placas verdes están también en la maqueta impresa; el ocre de las rocas es solo del render.</p>
 
 <table>
   <tr>

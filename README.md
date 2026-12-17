@@ -31,7 +31,7 @@
     <td align="center" valign="top">
       <a href="assets/galeria/maqueta-primer-plano.png"><img src="assets/galeria/maqueta-primer-plano.png" alt="Primer plano del diseño 3D con las estaciones y el refugio" width="460"></a>
       <p align="left">Cuatro estaciones con pantalla táctil, carcasas impresas en 3D y un centro de mando para compartir las decisiones.</p>
-      <sub>Render original del diseño.</sub>
+      <sub>Render del diseño con las pantallas del juego.</sub>
     </td>
     <td align="center" valign="top">
       <a href="assets/galeria/software-vista-frontal.png"><img src="assets/galeria/software-vista-frontal.png" alt="Captura directa de la base marciana en el software de JEZERO" width="460"></a>
@@ -107,12 +107,12 @@
 
 ## El diseño de la maqueta
 
-<p align="justify">El diseño reúne las cuatro estaciones sobre un terreno modular, con conexiones entre edificios y un soporte central para el dispositivo de mando. Cada estación se reconoce tanto por su edificio como por su pantalla.</p>
+<p align="justify">El diseño reúne las cuatro estaciones sobre un terreno modular, con conexiones entre edificios y un soporte central para el dispositivo de mando. Cada estación se reconoce por su edificio, su color y su pantalla: ocre en la Mina, azul en Agua, paneles solares en Energía y verde en el Invernadero.</p>
 
 <p align="center">
   <a href="assets/maqueta-jezero.mp4"><img src="assets/maqueta-jezero.gif" alt="Vista animada del diseño 3D de la maqueta JEZERO" width="800"></a>
   <br>
-  <sub>Render animado del diseño · <a href="assets/maqueta-jezero.mp4">Ver en MP4</a></sub>
+  <sub>Render animado del diseño con las pantallas del juego · <a href="assets/maqueta-jezero.mp4">Ver en MP4</a></sub>
 </p>
 
 <table>
@@ -123,7 +123,7 @@
   <tr>
     <td align="center" valign="top">
       <a href="assets/galeria/centro-de-mando.png"><img src="assets/galeria/centro-de-mando.png" alt="Render del dispositivo de mando en horizontal entre las estaciones" width="460"></a>
-      <br><sub>Render original con el dispositivo en horizontal.</sub>
+      <br><sub>Render con el juego abierto en horizontal.</sub>
     </td>
     <td align="center" valign="top">
       <a href="assets/galeria/prototipo-en-uso.webp"><img src="assets/galeria/prototipo-en-uso.webp" alt="Foto de JEZERO en uso: las cuatro estaciones táctiles y la colonia virtual en una tableta" width="460"></a>
